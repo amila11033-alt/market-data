@@ -1,0 +1,18 @@
+{
+ "generated_utc": "2026-12-05T03:11:00Z",
+ "last_bar": "2026-12-04",
+ "n_universe": 766,
+ "n_ok": 757,
+ "failed": [
+  "AES",
+  "ASK.AX",
+  "IFL.AX",
+  "MFG.AX",
+  "NSR.AX",
+  "PSTG",
+  "QUB.AX",
+  "TECH",
+  "XYX.AX"
+ ],
+ "source": "Yahoo Finance via yfinance; Stooq fallback"
+}
