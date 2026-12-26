@@ -1,0 +1,11 @@
+{
+ "generated_utc": "2026-12-26T01:51:51Z",
+ "last_bar": "2026-12-24",
+ "n_universe": 576,
+ "n_ok": 574,
+ "failed": [
+  "ANT",
+  "PSTG"
+ ],
+ "source": "Yahoo Finance via yfinance; Stooq fallback"
+}
